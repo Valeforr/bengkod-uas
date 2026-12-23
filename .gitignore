@@ -1,0 +1,94 @@
+# Environment files
+.env.*
+!.env.example
+!.env.docker.example
+
+# Backups
+*.bak
+*.backup
+*.dump
+*.sql.gz
+
+# Database files and exports
+*.sqlite
+*.sqlite3
+*.db
+*.xlsx
+*.pdf
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Testing artifacts
+/coverage/
+/test-results/
+/playwright-report/
+
+# Local agent configuration
+/AGENTS.md.bak
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# SQL dumps
+*.sql
+
+# Deployment secrets, local state and captured test output
+.aws/
+.agents/
+.npmrc.local
+.netrc
+credentials.json
+*.env
+*.env.*
+!.env.example
+!.env.docker.example
+*.sqlite*
+*.db-*
+*.sql.*
+*.dump.*
+*.bak.*
+*.gpg
+*.kdbx
+*.jks
+*.ppk
+*.crt
+*.tar
+*.tar.gz
+*.zip
+*.har
+*.trace
+/backups/
+/docs/stage-7-4/
+/screenshots/
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
